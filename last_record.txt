@@ -41,7 +41,7 @@ Seedance 2.0-2.5 模型资源包使用规则
 Managed Agent
 快速入门(新手版)
 Seedream 4.0-5.0 提示词指南
-Seedream 4.0 助力 Seedance 生视频最佳实践
+Doubao-Seedream-4.0 助力 Seedance 生视频最佳实践
 数据回流操作流程
 强化学习最佳实践
 如何设置控制台登录保持时间
@@ -55,7 +55,6 @@ Seedream 4.0 助力 Seedance 生视频最佳实践
 用量明细 CSV 解析最佳实践
 购买指南
 模型服务计费说明
-TPM 保障包计费说明
 联网内容插件产品计费
 豆包助手计费
 知识库计费
