@@ -58,7 +58,7 @@ Doubao-Seedream-4.0 助力 Seedance 生视频最佳实践
 联网内容插件产品计费
 豆包助手计费
 知识库计费
-Seedance 2.5 系列与 Seedance 2.0 系列模型开通、使用与退订说明
+Doubao-Seedance-2.5 系列与 Doubao-Seedance-2.0 系列模型开通、使用与退订说明
 Seedance 高级创作权益包购买说明
 方舟官方产物验证功能说明
 税率与发票
